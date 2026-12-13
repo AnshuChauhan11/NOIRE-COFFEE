@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — Collection</title>
+    <meta
+      name="description"
+      content="Compare three NOIRÉ coffees by roast intensity, flavor and brewing method."
+    />
+    <meta property="og:title" content="NOIRÉ — Collection" />
+    <meta
+      property="og:description"
+      content="Compare three NOIRÉ coffees by roast intensity, flavor and brewing method."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/collection.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/0.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-collection" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a
+        ><a aria-current="page" href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+        ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+        ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section class="opener">
+        <div>
+          <small class="label">Edition 01 / Three coffees</small>
+          <h1>The<br /><em>collection.</em></h1>
+          <p>
+            Begin with a flavor you love. Follow it from a floral first sip to a
+            lingering note of cocoa.
+          </p>
+        </div>
+        <figure>
+          <img
+            fetchpriority="high"
+            src="assets/images/0.webp"
+            srcset="assets/images/0-sm.webp 400w, assets/images/0.webp 512w"
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Edition 01 / Three coffees"
+          />
+        </figure>
+      </section>
+      <section
+        id="collection"
+        class="pad split"
+        tabindex="0"
+        aria-label="Coffee collection. Use left and right arrows to change coffee"
+      >
+        <div class="pack">
+          <img
+            loading="lazy"
+            alt="Midnight Reserve packaging"
+            src="assets/images/0.webp"
+            srcset="assets/images/0-sm.webp 400w, assets/images/0.webp 512w"
+            sizes="(max-width:650px) 100vw, 60vw"
+          />
+        </div>
+        <div>
+          <small class="label">02 &nbsp; / &nbsp; The collection</small>
+          <div id="roasts" class="choices"></div>
+          <div id="profile" aria-live="polite"></div>
+          <button class="link" id="details">Coffee details &nbsp; +</button>
+          <div class="controls">
+            <button class="prev" aria-label="Previous coffee">
+              <svg><use href="#arrow" /></svg></button
+            ><small id="count"></small
+            ><button class="next" aria-label="Next coffee">
+              <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="viewer pad split">
+        <div>
+          <small class="label">Object study &nbsp; / &nbsp; 3D</small>
+          <h2>The art<br />of the<br /><em>bean.</em></h2>
+          <p>
+            A fine gold rim. A pool of crema. Turn the cup to catch the light.
+          </p>
+          <button hidden id="view" aria-pressed="true">
+            <span>Show photograph</span>
+          </button>
+        </div>
+        <div class="object">
+          <img
+            loading="lazy"
+            src="assets/images/hero.webp"
+            srcset="
+              assets/images/hero-sm.webp  400w,
+              assets/images/hero.webp    1586w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Coffee study"
+          />
+          <div
+            id="webgl"
+            aria-label="Drag or use left and right arrows to rotate"
+          ></div>
+          <div class="mist"></div>
+          <small hidden id="hint">Drag to rotate &nbsp; / &nbsp; ← →</small>
+        </div>
+      </section>
+      <section class="pad split" id="sense">
+        <div>
+          <small class="label">04 &nbsp; / &nbsp; The senses</small>
+          <h2>
+            <span>Aroma.</span><span>Texture.</span><span><em>Warmth.</em></span
+            ><span>Depth.</span>
+          </h2>
+        </div>
+        <div class="wheel">
+          <svg
+            viewBox="-160 -160 320 320"
+            aria-label="Explore flavor families"
+            id="flavors"
+          ></svg>
+          <div aria-live="polite" id="note"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a
+          ><a aria-current="page" href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+          ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+          ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

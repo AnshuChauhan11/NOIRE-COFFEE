@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — The Art of Coffee</title>
+    <meta
+      name="description"
+      content="Follow coffee from roasted bean to espresso, discover three roast profiles and build your daily brewing ritual."
+    />
+    <meta property="og:title" content="NOIRÉ — The Art of Coffee" />
+    <meta
+      property="og:description"
+      content="Follow coffee from roasted bean to espresso, discover three roast profiles and build your daily brewing ritual."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/index.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/hero.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link
+      rel="preload"
+      as="image"
+      media="(max-aspect-ratio:103/100)"
+      href="assets/frames/mobile/frame_0001.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      media="(min-aspect-ratio:103/100)"
+      href="assets/frames/desktop/frame_0001.webp"
+    />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-index" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <div id="loader" aria-hidden="true">
+      <div class="logo">NOIRÉ</div>
+      <div id="bar"></div>
+      <span>00%</span>
+    </div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a aria-current="page" href="index.html">Home</a
+        ><a href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+        ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+        ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section id="cinema" aria-label="From bean to espresso">
+        <canvas aria-hidden="true"></canvas>
+        <div class="script">
+          <div class="caption">
+            <small class="label">01 &nbsp; / &nbsp; The origin</small>
+            <h1>
+              Every great<br />ritual <em>begins<br />somewhere.</em>
+            </h1>
+          </div>
+          <div class="caption">
+            <small class="label">02 &nbsp; / &nbsp; The transformation</small>
+            <h2>Crafted<br />with <em>intention.</em></h2>
+          </div>
+          <div class="caption">
+            <small class="label">03 &nbsp; / &nbsp; The extraction</small>
+            <h2>Depth in<br /><em>every drop.</em></h2>
+          </div>
+          <div class="caption">
+            <small class="label">04 &nbsp; / &nbsp; The reveal</small>
+            <h2>Coffee.<br />Beyond<br /><em>ordinary.</em></h2>
+            <a class="cta" href="collection.html"
+              >Explore the Collection <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="base">
+          <a href="#ritual"
+            ><svg><use href="#arrow" /></svg>Scroll to explore</a
+          >
+          <div class="track"><i></i></div>
+          <span class="number">01 / 04</span>
+        </div>
+        <small class="vertical">Beyond taste. Into ritual.</small>
+      </section>
+      <section class="light pad" id="ritual">
+        <small class="label">01 &nbsp; / &nbsp; The ritual</small>
+        <figure>
+          <img
+            loading="lazy"
+            src="assets/images/pour.webp"
+            srcset="
+              assets/images/pour-sm.webp 400w,
+              assets/images/pour.webp    627w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Water poured slowly into a filter"
+          />
+        </figure>
+        <h2>Not just<br />coffee.<br />A way of<br /><em>feeling.</em></h2>
+        <p>
+          We believe coffee is more than a drink. It is the pause between
+          moments, the warmth before conversation, and the ritual that makes the
+          everyday extraordinary.
+        </p>
+        <em class="sig">Beyond Taste. Into Ritual.</em>
+        <a class="link more" href="about.html">Our story &nbsp; ↗</a>
+      </section>
+      <section
+        id="collection"
+        class="pad split"
+        tabindex="0"
+        aria-label="Coffee collection. Use left and right arrows to change coffee"
+      >
+        <div class="pack">
+          <img
+            loading="lazy"
+            alt="Midnight Reserve packaging"
+            src="assets/images/0.webp"
+            srcset="assets/images/0-sm.webp 400w, assets/images/0.webp 512w"
+            sizes="(max-width:650px) 100vw, 60vw"
+          />
+        </div>
+        <div>
+          <small class="label">02 &nbsp; / &nbsp; The collection</small>
+          <div id="profile" aria-live="polite"></div>
+          <button class="link" id="details">Coffee details &nbsp; +</button>
+          <div class="controls">
+            <button class="prev" aria-label="Previous coffee">
+              <svg><use href="#arrow" /></svg></button
+            ><small id="count"></small
+            ><button class="next" aria-label="Next coffee">
+              <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="viewer pad split">
+        <div>
+          <small class="label">Object study &nbsp; / &nbsp; 3D</small>
+          <h2>The art<br />of the<br /><em>bean.</em></h2>
+          <p>
+            A fine gold rim. A pool of crema. Turn the cup to catch the light.
+          </p>
+          <button hidden id="view" aria-pressed="true">
+            <span>Show photograph</span>
+          </button>
+        </div>
+        <div class="object">
+          <img
+            loading="lazy"
+            src="assets/images/hero.webp"
+            srcset="
+              assets/images/hero-sm.webp  400w,
+              assets/images/hero.webp    1586w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Coffee study"
+          />
+          <div
+            id="webgl"
+            aria-label="Drag or use left and right arrows to rotate"
+          ></div>
+          <div class="mist"></div>
+          <small hidden id="hint">Drag to rotate &nbsp; / &nbsp; ← →</small>
+        </div>
+      </section>
+      <section id="origins" class="light pad">
+        <small class="label">03 &nbsp; / &nbsp; Origins</small>
+        <h2>From the <em>earth.</em></h2>
+        <figure>
+          <img
+            loading="lazy"
+            src="assets/images/farm.webp"
+            srcset="
+              assets/images/farm-sm.webp  400w,
+              assets/images/farm.webp    1800w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Coffee plantation in Minas Gerais, Brazil"
+          />
+        </figure>
+        <a
+          class="credit"
+          href="https://commons.wikimedia.org/wiki/File:Fazenda_Da_Lagoa.jpg"
+          >Fazenda Da Lagoa · Knase</a
+        >
+        ·
+        <a class="credit" href="https://creativecommons.org/licenses/by/3.0/de/"
+          >CC BY 3.0 DE</a
+        >
+        <div class="split">
+          <div class="map">
+            <img alt="World map" src="assets/images/map.svg" />
+          </div>
+          <div>
+            <div class="choices" id="places"></div>
+            <div id="place" aria-live="polite"></div>
+          </div>
+        </div>
+        <a class="link more" href="origins.html">Explore origins &nbsp; ↗</a>
+      </section>
+      <section id="craft">
+        <div class="journey">
+          <div id="model" aria-hidden="true"></div>
+          <div class="chapters">
+            <article>
+              <small>01 / 04</small>
+              <h2>The origin</h2>
+              <p>Coffee begins with the earth.</p>
+            </article>
+            <article>
+              <small>02 / 04</small>
+              <h2>The roast</h2>
+              <p>Heat transforms character.</p>
+            </article>
+            <article>
+              <small>03 / 04</small>
+              <h2>The grind</h2>
+              <p>Precision unlocks aroma.</p>
+            </article>
+            <article>
+              <small>04 / 04</small>
+              <h2>The ritual</h2>
+              <p>Every drop becomes a moment.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="pad split" id="sense">
+        <div>
+          <small class="label">04 &nbsp; / &nbsp; The senses</small>
+          <h2>
+            <span>Aroma.</span><span>Texture.</span><span><em>Warmth.</em></span
+            ><span>Depth.</span>
+          </h2>
+        </div>
+        <div class="wheel">
+          <svg
+            viewBox="-160 -160 320 320"
+            aria-label="Explore flavor families"
+            id="flavors"
+          ></svg>
+          <div aria-live="polite" id="note"></div>
+        </div>
+      </section>
+      <section id="brew" class="light pad">
+        <small class="label">05 &nbsp; / &nbsp; Brewing guide</small>
+        <h2>Take your <em>time.</em></h2>
+        <div class="choices" id="methods"></div>
+        <div class="calc">
+          <label
+            >Coffee · g<input
+              type="number"
+              id="dose"
+              min="1"
+              max="250"
+              step="0.1"
+              required
+              value="18" /></label
+          ><label
+            ><span id="ratioTitle">Ratio</span
+            ><input type="number" id="ratio" step="0.1" required value="2"
+          /></label>
+        </div>
+        <div class="split">
+          <div id="recipe" aria-live="polite"></div>
+          <div class="timer">
+            <time role="timer"></time>
+            <div class="actions">
+              <button class="cta" id="start">Start</button
+              ><button class="link" id="reset">Reset</button>
+            </div>
+            <p id="status" role="status"></p>
+          </div>
+        </div>
+        <a class="link more" href="ritual.html">Full brewing guide &nbsp; ↗</a>
+      </section>
+      <div class="marquee" aria-hidden="true">
+        <div>
+          Beyond taste. Into ritual. &nbsp; ✧ &nbsp; Beyond taste. Into ritual.
+          &nbsp; ✧ &nbsp;
+        </div>
+      </div>
+      <section class="light pad" id="gallery">
+        <small class="label">06 &nbsp; / &nbsp; The journal</small>
+        <h2>In <em>focus.</em></h2>
+        <div id="grid"></div>
+        <a class="link more" href="gallery.html"
+          >View all photographs &nbsp; ↗</a
+        >
+      </section>
+      <section class="pad">
+        <small class="label">Field notes</small>
+        <h2>The <em>journal.</em></h2>
+        <div class="stories">
+          <a class="story" href="journal.html?read=0" data-cat="Roast profiles"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/beans.webp"
+                srcset="
+                  assets/images/beans-sm.webp 400w,
+                  assets/images/beans.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="What a darker roast changes"
+              />
+            </figure>
+            <div>
+              <small>01 &nbsp; / &nbsp; Roast profiles</small>
+              <h3>What a darker roast changes</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=1" data-cat="Technique"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/pour.webp"
+                srcset="
+                  assets/images/pour-sm.webp 400w,
+                  assets/images/pour.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="The pause before the pour"
+              />
+            </figure>
+            <div>
+              <small>02 &nbsp; / &nbsp; Technique</small>
+              <h3>The pause before the pour</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=2" data-cat="Culture"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/clay.webp"
+                srcset="
+                  assets/images/clay-sm.webp 400w,
+                  assets/images/clay.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="The cup you reach for"
+              />
+            </figure>
+            <div>
+              <small>03 &nbsp; / &nbsp; Culture</small>
+              <h3>The cup you reach for</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          >
+        </div>
+        <a class="link more" href="journal.html">All essays &nbsp; ↗</a>
+      </section>
+      <section id="closing" class="pad">
+        <div class="mist"></div>
+        <h2>Make every<br />moment<br /><em>a ritual.</em></h2>
+        <p>Exceptional coffee. Extraordinary everyday moments.</p>
+        <a class="cta" href="collection.html"
+          >Discover Your Coffee <svg><use href="#arrow" /></svg
+        ></a>
+        <form>
+          <label for="email">Noiré letters · Demo only</label>
+          <div>
+            <input
+              id="email"
+              type="email"
+              required
+              placeholder="Your email address"
+              autocomplete="email"
+            /><button aria-label="Check email address">
+              <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a aria-current="page" href="index.html">Home</a
+          ><a href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+          ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+          ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

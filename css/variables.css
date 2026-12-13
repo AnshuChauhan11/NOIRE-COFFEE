@@ -1,0 +1,40 @@
+@font-face {
+  font-family: Bodoni;
+  src: url(../assets/fonts/bodoni-moda-latin-wght-normal.woff2);
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Manrope;
+  src: url(../assets/fonts/manrope-latin-wght-normal.woff2);
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cormorant;
+  src: url(../assets/fonts/cormorant-garamond-latin-500-italic.woff2);
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  --obsidian: #100c09;
+  --roasted-brown: #493022;
+  --champagne-gold: #b88a52;
+  --warm-crema: #e8dcc8;
+  --soft-ivory: #f8f3e9;
+  --muted-bronze: #80634a;
+  --deep-black: #080605;
+  --font-display: Bodoni, serif;
+  --font-body: Manrope, sans-serif;
+  --font-accent: Cormorant, serif;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --black: var(--obsidian);
+  --espresso: #281a12;
+  --brown: var(--roasted-brown);
+  --gold: var(--champagne-gold);
+  --crema: var(--warm-crema);
+  --ivory: var(--soft-ivory);
+  --bronze: var(--muted-bronze);
+  --edge: 6vw;
+  --accent: #edc18e;
+}

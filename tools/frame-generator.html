@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>NOIRÉ · Frame studio</title>
+  <style>
+    body {
+      margin: 4vw;
+      background: #100c09;
+      color: wheat;
+      font: 18px system-ui;
+    }
+    canvas {
+      display: block;
+      width: min(90vw, 950px);
+      max-height: 75vh;
+      object-fit: contain;
+    }
+    button,
+    select,
+    input {
+      padding: 12px;
+      margin: 10px;
+    }
+  </style>
+  <h1>NOIRÉ / Frame studio</h1>
+  <select>
+    <option>desktop</option>
+    <option>mobile</option></select
+  ><input type="range" min="1" max="180" value="1" /><output>1</output
+  ><button id="save">Download frame</button
+  ><button id="all">Export to folder</button>
+  <p>
+    Use Chrome or Edge on localhost for folder export. Choose an empty folder
+    for the selected size. Matching filenames will be overwritten.
+  </p>
+  <script type="module" src="generator.js"></script>
+</html>

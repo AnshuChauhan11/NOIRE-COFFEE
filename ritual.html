@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — Ritual</title>
+    <meta
+      name="description"
+      content="Calculate a dose, adjust your ratio and time espresso, pour over or French press coffee."
+    />
+    <meta property="og:title" content="NOIRÉ — Ritual" />
+    <meta
+      property="og:description"
+      content="Calculate a dose, adjust your ratio and time espresso, pour over or French press coffee."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/ritual.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/pour.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-ritual" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a><a href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+        ><a aria-current="page" href="ritual.html">Ritual</a
+        ><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section class="opener">
+        <div>
+          <small class="label">Brewing ritual</small>
+          <h1>Find your<br /><em>rhythm.</em></h1>
+          <p>
+            Choose a method, measure the coffee and set your ratio. The timer is
+            yours to start when the water meets the grounds.
+          </p>
+        </div>
+        <figure>
+          <img
+            fetchpriority="high"
+            src="assets/images/pour.webp"
+            srcset="
+              assets/images/pour-sm.webp 400w,
+              assets/images/pour.webp    627w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Brewing ritual"
+          />
+        </figure>
+      </section>
+      <section id="brew" class="light pad">
+        <small class="label">05 &nbsp; / &nbsp; Brewing guide</small>
+        <h2>Take your <em>time.</em></h2>
+        <div class="choices" id="methods"></div>
+        <div class="calc">
+          <label
+            >Coffee · g<input
+              type="number"
+              id="dose"
+              min="1"
+              max="250"
+              step="0.1"
+              required
+              value="18" /></label
+          ><label
+            ><span id="ratioTitle">Ratio</span
+            ><input type="number" id="ratio" step="0.1" required value="2"
+          /></label>
+        </div>
+        <div class="split">
+          <div id="recipe" aria-live="polite"></div>
+          <div class="timer">
+            <time role="timer"></time>
+            <div class="actions">
+              <button class="cta" id="start">Start</button
+              ><button class="link" id="reset">Reset</button>
+            </div>
+            <p id="status" role="status"></p>
+          </div>
+        </div>
+      </section>
+      <section class="pad split">
+        <figure>
+          <img
+            loading="lazy"
+            src="assets/images/shot.webp"
+            srcset="
+              assets/images/shot-sm.webp 400w,
+              assets/images/shot.webp    627w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Espresso flowing into a black cup"
+          />
+        </figure>
+        <div>
+          <small class="label">Keep a brew log</small>
+          <h2>One change<br /><em>at a time.</em></h2>
+          <p>
+            Write down the dose, grind and time. For the next cup, change just
+            one of them. Taste both cups at a similar temperature.
+          </p>
+          <a class="link more" href="journal.html?read=3"
+            >Read the espresso guide &nbsp; ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+          ><a aria-current="page" href="ritual.html">Ritual</a
+          ><a href="gallery.html">Gallery</a><a href="journal.html">Journal</a
+          ><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

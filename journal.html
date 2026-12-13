@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — Journal</title>
+    <meta
+      name="description"
+      content="Read the NOIRÉ journal on brewing, roast profiles, coffee culture and education."
+    />
+    <meta property="og:title" content="NOIRÉ — Journal" />
+    <meta
+      property="og:description"
+      content="Read the NOIRÉ journal on brewing, roast profiles, coffee culture and education."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/journal.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/beans.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-journal" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a><a href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+        ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+        ><a aria-current="page" href="journal.html">Journal</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section class="pad" id="library">
+        <small class="label">NOIRÉ &nbsp; / &nbsp; Field notes</small>
+        <h1>The <em>journal.</em></h1>
+        <label
+          >Search essays<input
+            id="search"
+            type="search"
+            placeholder="Try espresso"
+        /></label>
+        <div id="topics" class="choices"></div>
+        <p id="matches" role="status"></p>
+        <div class="stories">
+          <a class="story" href="journal.html?read=0" data-cat="Roast profiles"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/beans.webp"
+                srcset="
+                  assets/images/beans-sm.webp 400w,
+                  assets/images/beans.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="What a darker roast changes"
+              />
+            </figure>
+            <div>
+              <small>01 &nbsp; / &nbsp; Roast profiles</small>
+              <h3>What a darker roast changes</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=1" data-cat="Technique"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/pour.webp"
+                srcset="
+                  assets/images/pour-sm.webp 400w,
+                  assets/images/pour.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="The pause before the pour"
+              />
+            </figure>
+            <div>
+              <small>02 &nbsp; / &nbsp; Technique</small>
+              <h3>The pause before the pour</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=2" data-cat="Culture"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/clay.webp"
+                srcset="
+                  assets/images/clay-sm.webp 400w,
+                  assets/images/clay.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="The cup you reach for"
+              />
+            </figure>
+            <div>
+              <small>03 &nbsp; / &nbsp; Culture</small>
+              <h3>The cup you reach for</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=3" data-cat="Education"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/shot.webp"
+                srcset="
+                  assets/images/shot-sm.webp 400w,
+                  assets/images/shot.webp    627w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="Reading an espresso shot"
+              />
+            </figure>
+            <div>
+              <small>04 &nbsp; / &nbsp; Education</small>
+              <h3>Reading an espresso shot</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          ><a class="story" href="journal.html?read=4" data-cat="Education"
+            ><figure>
+              <img
+                loading="lazy"
+                src="assets/images/farm.webp"
+                srcset="
+                  assets/images/farm-sm.webp  400w,
+                  assets/images/farm.webp    1800w
+                "
+                sizes="(max-width:650px) 100vw, 60vw"
+                alt="A landscape in a label"
+              />
+            </figure>
+            <div>
+              <small>05 &nbsp; / &nbsp; Education</small>
+              <h3>A landscape in a label</h3>
+              <span class="link">Read essay ↗</span>
+            </div></a
+          >
+        </div>
+      </section>
+      <section hidden class="light pad" id="reader"></section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+          ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+          ><a aria-current="page" href="journal.html">Journal</a
+          ><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

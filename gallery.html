@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — Gallery</title>
+    <meta
+      name="description"
+      content="Browse the visual archive of coffee, packaging, brewing, ceramics and growing landscapes."
+    />
+    <meta property="og:title" content="NOIRÉ — Gallery" />
+    <meta
+      property="og:description"
+      content="Browse the visual archive of coffee, packaging, brewing, ceramics and growing landscapes."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/gallery.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/shot.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-gallery" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a><a href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+        ><a href="ritual.html">Ritual</a
+        ><a aria-current="page" href="gallery.html">Gallery</a
+        ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section class="light pad" id="gallery">
+        <small class="label">Photographic archive</small>
+        <h1>In <em>focus.</em></h1>
+        <div id="filters" class="choices"></div>
+        <div id="grid"></div>
+      </section>
+      <section class="pad">
+        <small class="label">Landscape credit</small>
+        <p>
+          <a
+            class="credit"
+            href="https://commons.wikimedia.org/wiki/File:Fazenda_Da_Lagoa.jpg"
+            >Fazenda Da Lagoa · Knase</a
+          >
+          ·
+          <a
+            class="credit"
+            href="https://creativecommons.org/licenses/by/3.0/de/"
+            >CC BY 3.0 DE</a
+          >
+        </p>
+        <a class="link more" href="journal.html"
+          >Explore the journal &nbsp; ↗</a
+        >
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a><a href="origins.html">Origins</a
+          ><a href="ritual.html">Ritual</a
+          ><a aria-current="page" href="gallery.html">Gallery</a
+          ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

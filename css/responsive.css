@@ -1,0 +1,362 @@
+@media (max-width: 1100px) {
+  nav {
+    gap: 2vw;
+  }
+  .intro p {
+    width: 39vw;
+  }
+  .pad {
+    padding-inline: 6vw;
+  }
+  .split {
+    gap: 5vw;
+  }
+  .vertical {
+    display: none;
+  }
+  .intro .actions {
+    gap: 20px;
+  }
+  .intro .cta {
+    padding: 0 15px;
+    gap: 10px;
+  }
+  footer > div {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 900px) {
+  header,
+  header.stuck {
+    height: 70px;
+    padding-inline: 6%;
+  }
+  header .outline {
+    display: none;
+  }
+  #menu {
+    display: grid;
+    place-content: center;
+    gap: 7px;
+    width: 44px;
+    height: 44px;
+    z-index: 1;
+  }
+  #menu i {
+    width: 28px;
+    height: 1px;
+    background: currentColor;
+    transition: 0.4s;
+  }
+  nav {
+    position: fixed;
+    inset: 0;
+    transform: none;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--black);
+    color: var(--ivory);
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.35s;
+  }
+  nav a {
+    font: 400 8vw Bodoni;
+  }
+  .open nav {
+    opacity: 1;
+    visibility: visible;
+  }
+  .open #menu {
+    color: white;
+  }
+  .open i:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+  .open i:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+  body:has(.open),
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+  #home {
+    justify-content: flex-start;
+    padding: 90px 6% 86px;
+  }
+  .stage {
+    width: 85%;
+    right: -15%;
+    height: 50%;
+    top: 24%;
+  }
+  h1 {
+    font-size: 10vw;
+    margin: 25px 0;
+  }
+  .intro p {
+    margin-top: 24vw;
+    width: 56vw;
+  }
+  #ritual figure {
+    right: 3%;
+    width: 48%;
+  }
+  #origins .split,
+  #brew .split {
+    grid-template-columns: 1fr;
+  }
+  .map {
+    max-width: 580px;
+    width: 100%;
+    margin: auto;
+  }
+  #recipe {
+    min-height: 0;
+  }
+  .choices {
+    gap: 25px;
+  }
+  .timer time {
+    font-size: 80px;
+  }
+  #closing {
+    background-size:
+      cover,
+      100% auto;
+    background-position:
+      center,
+      center top;
+    justify-content: flex-end;
+    padding-top: 50vw;
+  }
+  #closing .mist {
+    left: 0;
+    bottom: 50%;
+  }
+}
+@media (max-width: 650px) {
+  #home {
+    padding: 86px 6% 78px;
+    justify-content: center;
+  }
+  .label {
+    font-size: 9px;
+    letter-spacing: 0.13em;
+    gap: 10px;
+  }
+  .label:before {
+    width: 22px;
+  }
+  h1 {
+    font-size: 15.5vw;
+    line-height: 0.91;
+    margin: 20px 0 0;
+  }
+  .stage {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    mask-image: none;
+  }
+  .stage img,
+  #webgl,
+  .stage .mist {
+    position: absolute;
+    top: var(--photo-top, 33%);
+    height: 64vw;
+    width: 100%;
+  }
+  .stage.live {
+    background: none;
+  }
+  .live #webgl {
+    background: radial-gradient(ellipse closest-side, #85421b, transparent);
+  }
+  .intro p {
+    margin: 61vw 0 22px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .intro .actions {
+    gap: 4vw;
+  }
+  .intro .cta,
+  .intro .link {
+    font-size: clamp(11px, 3vw, 15px);
+  }
+  .intro .cta {
+    padding: 0 3vw;
+    height: 48px;
+    gap: 6px;
+  }
+  .intro svg {
+    width: 17px;
+  }
+  .base {
+    bottom: 14px;
+    font-size: 9px;
+  }
+  .base a,
+  #view {
+    gap: 6px;
+  }
+  .split {
+    grid-template-columns: 100%;
+    gap: 36px;
+  }
+  h2,
+  #profile h2,
+  article h2 {
+    font-size: 11.4vw;
+  }
+  #ritual figure {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 92vw;
+    margin-top: 30px;
+  }
+  #ritual h2 {
+    font-size: 14vw;
+    margin-top: -12vw;
+    mix-blend-mode: normal;
+    color: var(--espresso);
+    background: var(--ivory);
+    width: 90%;
+    padding-top: 20px;
+  }
+  #ritual h2 em {
+    color: var(--accent);
+  }
+  #ritual p {
+    width: auto;
+  }
+  .pack {
+    height: 92vw;
+  }
+  .controls {
+    margin-top: 28px;
+  }
+  .choices {
+    gap: 5vw;
+  }
+  .choices button {
+    font-size: 12px;
+  }
+  article {
+    padding: 22vw 6vw;
+    background-size: cover, cover;
+  }
+  #origins figure {
+    height: 65vw;
+    margin-top: 30px;
+  }
+  #sense h2 {
+    font-size: 15vw;
+  }
+  .wheel {
+    width: 100%;
+  }
+  #grid {
+    display: block;
+  }
+  #grid button {
+    width: 100%;
+    margin-bottom: 32px;
+  }
+  #grid button:nth-child(n) figure {
+    height: 80vw;
+  }
+  #grid button:first-child figure {
+    height: 110vw;
+  }
+  #grid button:first-child img {
+    object-fit: contain;
+    background: #2c180f;
+  }
+  footer {
+    padding: 48px 6%;
+  }
+  footer > div {
+    gap: 22px;
+  }
+  footer > div:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  footer small {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  :before,
+  :after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (min-width: 651px) and (max-width: 900px) {
+  #home {
+    justify-content: center;
+    padding-block: 100px;
+  }
+  .stage {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    mask-image: none;
+  }
+  .stage img,
+  #webgl,
+  .stage .mist {
+    position: absolute;
+    top: calc(var(--photo-top) - 10vw);
+    height: 52vw;
+    width: 83%;
+    right: 0;
+  }
+  .stage.live {
+    background: none;
+  }
+  .live #webgl {
+    background: radial-gradient(ellipse closest-side, #85421b, transparent);
+  }
+  h1 {
+    font-size: 11.8vw;
+  }
+  .intro p {
+    margin: 43vw 0 24px;
+    width: 80vw;
+  }
+  .stage img {
+    mask-image: radial-gradient(
+      ellipse closest-side,
+      black 73%,
+      transparent 125%
+    );
+  }
+}
+@media (max-width: 650px) {
+  .stage img {
+    mask-image: linear-gradient(transparent, #000 15%, #000 83%, transparent);
+  }
+}
+@media (min-width: 651px) and (max-width: 900px) {
+  .stage img {
+    mask-image: linear-gradient(transparent, #000 23%, #000 78%, transparent);
+  }
+}
+@media (max-width: 900px) {
+  .link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .link:after {
+    bottom: 6px;
+  }
+}

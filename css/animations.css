@@ -1,0 +1,38 @@
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+details[open] p {
+  animation: unfold 0.48s var(--ease-luxury);
+}
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 5px #90461533;
+  }
+}
+.map button[aria-pressed="true"]:after {
+  animation: pulse 2.6s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  #cinema {
+    background-image: url(../assets/frames/desktop/frame_0180.webp);
+  }
+  #cinema .caption {
+    visibility: hidden;
+  }
+  #cinema .caption:last-child {
+    visibility: visible;
+  }
+  #cinema .number,
+  #cinema .track,
+  #loader {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) and (max-aspect-ratio: 103/100) {
+  #cinema {
+    background-image: url(../assets/frames/mobile/frame_0180.webp);
+  }
+}

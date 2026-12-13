@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>NOIRÉ — Origins</title>
+    <meta
+      name="description"
+      content="Explore three coffee landscapes, with regional tasting notes, example elevations and processing methods."
+    />
+    <meta property="og:title" content="NOIRÉ — Origins" />
+    <meta
+      property="og:description"
+      content="Explore three coffee landscapes, with regional tasting notes, example elevations and processing methods."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noire.example/origins.html" />
+    <meta
+      property="og:image"
+      content="https://noire.example/assets/images/farm.webp"
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <link rel="stylesheet" href="assets/vendor/lenis.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="js/entry.js"></script>
+    <noscript
+      ><style>
+        #loader,
+        #menu {
+          display: none;
+        }
+        header nav {
+          position: static;
+          visibility: visible;
+          opacity: 1;
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          padding: 0;
+          transform: none;
+          background: none;
+          color: inherit;
+        }
+        header nav a {
+          font: 14px Manrope;
+        }
+        header {
+          position: relative;
+          height: auto !important;
+          flex-wrap: wrap;
+          padding-block: 18px;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="page-origins" id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 32 16">
+        <path
+          d="M1 8h29m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="curtain" aria-hidden="true" class="logo">NOIRÉ</div>
+    <div id="cursor"></div>
+    <header>
+      <div id="progress"></div>
+      <a class="logo" href="index.html">NOIRÉ</a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a><a href="collection.html">Collection</a
+        ><a href="about.html">Our Story</a
+        ><a aria-current="page" href="origins.html">Origins</a
+        ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+        ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="outline"
+        >Contact <svg><use href="#arrow" /></svg></a
+      ><button
+        id="menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <i></i><i></i>
+      </button>
+    </header>
+    <main id="main">
+      <section class="opener">
+        <div>
+          <small class="label">Coffee origins</small>
+          <h1>A sense<br />of <em>place.</em></h1>
+          <p>
+            Three countries, three starting points. Select a place on the map to
+            follow its flavors.
+          </p>
+        </div>
+        <figure>
+          <img
+            fetchpriority="high"
+            src="assets/images/farm.webp"
+            srcset="
+              assets/images/farm-sm.webp  400w,
+              assets/images/farm.webp    1800w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Coffee origins"
+          />
+        </figure>
+      </section>
+      <section id="origins" class="light pad">
+        <small class="label">03 &nbsp; / &nbsp; Origins</small>
+        <h2>From the <em>earth.</em></h2>
+        <figure>
+          <img
+            loading="lazy"
+            src="assets/images/farm.webp"
+            srcset="
+              assets/images/farm-sm.webp  400w,
+              assets/images/farm.webp    1800w
+            "
+            sizes="(max-width:650px) 100vw, 60vw"
+            alt="Coffee plantation in Minas Gerais, Brazil"
+          />
+        </figure>
+        <a
+          class="credit"
+          href="https://commons.wikimedia.org/wiki/File:Fazenda_Da_Lagoa.jpg"
+          >Fazenda Da Lagoa · Knase</a
+        >
+        ·
+        <a class="credit" href="https://creativecommons.org/licenses/by/3.0/de/"
+          >CC BY 3.0 DE</a
+        >
+        <div class="split">
+          <div class="map">
+            <img alt="World map" src="assets/images/map.svg" />
+          </div>
+          <div>
+            <div class="choices" id="places"></div>
+            <div id="place" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section class="pad split">
+        <h2>Behind<br />the <em>label.</em></h2>
+        <div>
+          <p>
+            We want a coffee label to tell you who grew the fruit, how it was
+            processed and when it was harvested. Those details change from lot
+            to lot.
+          </p>
+          <p>
+            The examples on this map illustrate growing regions. They do not
+            identify NOIRÉ suppliers or certify sourcing practices.
+          </p>
+          <a class="link more" href="journal.html?read=4"
+            >Read about provenance &nbsp; ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Beyond taste. Into ritual.<br />Make space for a slower cup.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="collection.html">Collection</a
+          ><a href="about.html">Our Story</a
+          ><a aria-current="page" href="origins.html">Origins</a
+          ><a href="ritual.html">Ritual</a><a href="gallery.html">Gallery</a
+          ><a href="journal.html">Journal</a><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          hello@noire.example<br /><a href="contact.html#letters"
+            >Noiré letters · Demo</a
+          >
+        </div>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="logo">NOIRÉ</div>
+      <div>
+        <small>© NOIRÉ 2026</small><small>Brew slowly. Live fully.</small>
+      </div>
+    </footer>
+    <dialog data-lenis-prevent aria-labelledby="title">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+      <div class="controls">
+        <button class="prev" aria-label="Previous image">
+          <svg><use href="#arrow" /></svg></button
+        ><button class="next" aria-label="Next image">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>
